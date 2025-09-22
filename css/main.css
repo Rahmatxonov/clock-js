@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #2a3747, #1a232f);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  text-align: center;
+}
+
+.clock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 15px;
+  margin-bottom: 15px;
+}
+
+.hour,
+.minute,
+.second {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease-in-out;
+}
+
+.hour:hover,
+.minute:hover,
+.second:hover {
+  transform: scale(1.1);
+}
+
+.hour {
+  background: linear-gradient(145deg, #ff4e50, #ff1c1c);
+}
+.minute {
+  background: linear-gradient(145deg, #f9d423, #f39c12);
+}
+.second {
+  background: linear-gradient(145deg, #00c853, #009624);
+}
+
+.years {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 10px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 480px) {
+  .hour,
+  .minute,
+  .second {
+    width: 55px;
+    height: 55px;
+    font-size: 1.2rem;
+  }
+
+  .years {
+    flex-direction: column;
+    row-gap: 5px;
+    font-size: 0.8rem;
+  }
+}
